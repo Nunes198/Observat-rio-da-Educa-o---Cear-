@@ -1,0 +1,185 @@
+id_municipio,nome_municipio,sigla_uf,crede_codigo,crede_nome,macrorregiao,populacao_censo2022,populacao_0_a_17
+2300101,Abaiara,CE,16,CREDE 16 - Iguatu,Centro Sul,10038,2650
+2300150,Acarape,CE,8,CREDE 8 - Baturité,Maciço de Baturité,14027,3903
+2300200,Acaraú,CE,3,CREDE 3 - Acaraú,Litoral Norte,65264,18232
+2300309,Acopiara,CE,15,CREDE 15 - Tauá,Sertão dos Inhamuns,44962,10732
+2300408,Aiuaba,CE,20,CREDE 20 - Brejo Santo,Cariri,14076,3587
+2300507,Alcântaras,CE,6,CREDE 6 - Sobral,Sertão de Sobral,11369,2878
+2300606,Altaneira,CE,18,CREDE 18 - Crato,Cariri,6782,1793
+2300705,Alto Santo,CE,10,CREDE 10 - Russas,Vale do Jaguaribe,14155,3509
+2300754,Amontada,CE,2,CREDE 2 - Itapipoca,Litoral Oeste / Vale do Curu,42156,13113
+2300804,Antonina do Norte,CE,18,CREDE 18 - Crato,Cariri,7245,1851
+2300903,Apuiarés,CE,13,CREDE 13 - Crateús,Sertão dos Crateús,12928,3230
+2301000,Aquiraz,CE,1,CREDE 1 - Maracanaú,Grande Fortaleza,80645,19150
+2301109,Aracati,CE,9,CREDE 9 - Horizonte,Litoral Leste / Grande Fortaleza,75113,18166
+2301208,Aracoiaba,CE,2,CREDE 2 - Itapipoca,Litoral Oeste / Vale do Curu,25553,6469
+2301257,Ararendá,CE,8,CREDE 8 - Baturité,Maciço de Baturité,11096,2832
+2301307,Araripe,CE,18,CREDE 18 - Crato,Cariri,19783,5789
+2301406,Aratuba,CE,8,CREDE 8 - Baturité,Maciço de Baturité,11224,2961
+2301505,Arneiroz,CE,15,CREDE 15 - Tauá,Sertão dos Inhamuns,7429,1884
+2301604,Assaré,CE,18,CREDE 18 - Crato,Cariri,21697,5427
+2301703,Aurora,CE,20,CREDE 20 - Brejo Santo,Cariri,23714,5680
+2301802,Baixio,CE,17,CREDE 17 - Icó,Centro Sul,5704,1294
+2301851,Banabuiú,CE,12,CREDE 12 - Quixadá,Sertão Central,17195,4704
+2301901,Barbalha,CE,19,CREDE 19 - Juazeiro do Norte,Cariri,75033,20578
+2301950,Barreira,CE,4,CREDE 4 - Camocim,Litoral Norte,22392,5914
+2302008,Barro,CE,3,CREDE 3 - Acaraú,Litoral Norte,19381,4443
+2302057,Barroquinha,CE,4,CREDE 4 - Camocim,Litoral Norte,14567,3816
+2302107,Baturité,CE,8,CREDE 8 - Baturité,Maciço de Baturité,35218,9084
+2302206,Beberibe,CE,9,CREDE 9 - Horizonte,Litoral Leste / Grande Fortaleza,53114,12867
+2302305,Bela Cruz,CE,13,CREDE 13 - Crateús,Sertão dos Crateús,32775,8560
+2302404,Boa Viagem,CE,12,CREDE 12 - Quixadá,Sertão Central,50411,12857
+2302503,Brejo Santo,CE,20,CREDE 20 - Brejo Santo,Cariri,51090,11878
+2302602,Camocim,CE,4,CREDE 4 - Camocim,Litoral Norte,62326,16464
+2302701,Campos Sales,CE,20,CREDE 20 - Brejo Santo,Cariri,25135,6350
+2302800,Canindé,CE,7,CREDE 7 - Canindé,Sertão de Canindé,74174,19724
+2302909,Capistrano,CE,8,CREDE 8 - Baturité,Maciço de Baturité,17254,4617
+2303006,Caridade,CE,7,CREDE 7 - Canindé,Sertão de Canindé,16377,4636
+2303204,Caririaçu,CE,6,CREDE 6 - Sobral,Sertão de Sobral,26320,7234
+2303105,Cariré,CE,5,CREDE 5 - Tianguá,Serra da Ibiapaba,17632,4358
+2303303,Cariús,CE,16,CREDE 16 - Iguatu,Centro Sul,17015,3895
+2303402,Carnaubal,CE,16,CREDE 16 - Iguatu,Centro Sul,17210,4781
+2303501,Cascavel,CE,1,CREDE 1 - Maracanaú,Grande Fortaleza,72720,17658
+2303600,Catarina,CE,13,CREDE 13 - Crateús,Sertão dos Crateús,10243,2589
+2303659,Catunda,CE,12,CREDE 12 - Quixadá,Sertão Central,10444,2648
+2303709,Caucaia,CE,1,CREDE 1 - Maracanaú,Grande Fortaleza,355679,92995
+2303808,Cedro,CE,17,CREDE 17 - Icó,Centro Sul,22344,5139
+2303907,Chaval,CE,4,CREDE 4 - Camocim,Litoral Norte,12462,3396
+2303956,Chorozinho,CE,9,CREDE 9 - Horizonte,Litoral Leste / Grande Fortaleza,20163,5159
+2303931,Choró,CE,12,CREDE 12 - Quixadá,Sertão Central,12113,3400
+2304004,Coreaú,CE,6,CREDE 6 - Sobral,Sertão de Sobral,20953,5589
+2304103,Crateús,CE,13,CREDE 13 - Crateús,Sertão dos Crateús,76390,18329
+2304202,Crato,CE,18,CREDE 18 - Crato,Cariri,131050,33336
+2304236,Croatá,CE,5,CREDE 5 - Tianguá,Serra da Ibiapaba,17481,4564
+2304251,Cruz,CE,3,CREDE 3 - Acaraú,Litoral Norte,29761,7941
+2304269,Deputado Irapuan Pinheiro,CE,14,CREDE 14 - Senador Pompeu,Sertão Central,8932,1984
+2304277,Ererê,CE,11,CREDE 11 - Jaguaribe,Vale do Jaguaribe,6474,1576
+2304285,Eusébio,CE,1,CREDE 1 - Maracanaú,Grande Fortaleza,74170,19451
+2304301,Farias Brito,CE,19,CREDE 19 - Juazeiro do Norte,Cariri,18217,4582
+2304350,Forquilha,CE,6,CREDE 6 - Sobral,Sertão de Sobral,24173,6141
+2304400,Fortaleza,CE,0,SEFOR - Fortaleza,Grande Fortaleza,2428708,543958
+2304459,Fortim,CE,19,CREDE 19 - Juazeiro do Norte,Cariri,17294,4066
+2304509,Frecheirinha,CE,6,CREDE 6 - Sobral,Sertão de Sobral,15657,4306
+2304608,General Sampaio,CE,7,CREDE 7 - Canindé,Sertão de Canindé,6734,1904
+2304707,Granja,CE,4,CREDE 4 - Camocim,Litoral Norte,53344,15037
+2304806,Granjeiro,CE,19,CREDE 19 - Juazeiro do Norte,Cariri,4841,1256
+2304657,Graça,CE,6,CREDE 6 - Sobral,Sertão de Sobral,13801,3663
+2304905,Groaíras,CE,6,CREDE 6 - Sobral,Sertão de Sobral,10910,2536
+2304954,Guaiúba,CE,1,CREDE 1 - Maracanaú,Grande Fortaleza,24325,6530
+2305001,Guaraciaba do Norte,CE,5,CREDE 5 - Tianguá,Serra da Ibiapaba,42053,11689
+2305100,Guaramiranga,CE,8,CREDE 8 - Baturité,Maciço de Baturité,5654,1295
+2305209,Hidrolândia,CE,17,CREDE 17 - Icó,Centro Sul,17855,4550
+2305233,Horizonte,CE,9,CREDE 9 - Horizonte,Litoral Leste / Grande Fortaleza,74755,20222
+2305266,Ibaretama,CE,12,CREDE 12 - Quixadá,Sertão Central,11956,3229
+2305308,Ibiapina,CE,5,CREDE 5 - Tianguá,Serra da Ibiapaba,23965,6700
+2305332,Ibicuitinga,CE,10,CREDE 10 - Russas,Vale do Jaguaribe,11611,2826
+2305357,Icapuí,CE,5,CREDE 5 - Tianguá,Serra da Ibiapaba,21433,5332
+2305407,Icó,CE,16,CREDE 16 - Iguatu,Centro Sul,62642,15761
+2305506,Iguatu,CE,12,CREDE 12 - Quixadá,Sertão Central,98064,23528
+2305605,Independência,CE,13,CREDE 13 - Crateús,Sertão dos Crateús,24024,5389
+2305654,Ipaporanga,CE,12,CREDE 12 - Quixadá,Sertão Central,11575,2875
+2305704,Ipaumirim,CE,11,CREDE 11 - Jaguaribe,Vale do Jaguaribe,12083,3210
+2305803,Ipu,CE,5,CREDE 5 - Tianguá,Serra da Ibiapaba,41081,10670
+2305902,Ipueiras,CE,13,CREDE 13 - Crateús,Sertão dos Crateús,36798,9521
+2306009,Iracema,CE,17,CREDE 17 - Icó,Centro Sul,14001,3396
+2306108,Irauçuba,CE,6,CREDE 6 - Sobral,Sertão de Sobral,23915,7060
+2306256,Itaitinga,CE,1,CREDE 1 - Maracanaú,Grande Fortaleza,64650,14692
+2306207,Itaiçaba,CE,9,CREDE 9 - Horizonte,Litoral Leste / Grande Fortaleza,7536,1717
+2306306,Itapagé,CE,2,CREDE 2 - Itapipoca,Litoral Oeste / Vale do Curu,46426,12361
+2306405,Itapipoca,CE,2,CREDE 2 - Itapipoca,Litoral Oeste / Vale do Curu,131123,37160
+2306504,Itapiúna,CE,8,CREDE 8 - Baturité,Maciço de Baturité,17841,4759
+2306553,Itarema,CE,3,CREDE 3 - Acaraú,Litoral Norte,42957,12665
+2306603,Itatira,CE,7,CREDE 7 - Canindé,Sertão de Canindé,20424,5650
+2306702,Jaguaretama,CE,10,CREDE 10 - Russas,Vale do Jaguaribe,17232,4167
+2306801,Jaguaribara,CE,11,CREDE 11 - Jaguaribe,Vale do Jaguaribe,10356,2612
+2306900,Jaguaribe,CE,10,CREDE 10 - Russas,Vale do Jaguaribe,33726,7976
+2307007,Jaguaruana,CE,10,CREDE 10 - Russas,Vale do Jaguaribe,31701,7368
+2307106,Jardim,CE,11,CREDE 11 - Jaguaribe,Vale do Jaguaribe,27411,7637
+2307205,Jati,CE,3,CREDE 3 - Acaraú,Litoral Norte,7861,2071
+2307254,Jijoca de Jericoacoara,CE,20,CREDE 20 - Brejo Santo,Cariri,25555,7154
+2307304,Juazeiro do Norte,CE,19,CREDE 19 - Juazeiro do Norte,Cariri,286120,73782
+2307403,Jucás,CE,16,CREDE 16 - Iguatu,Centro Sul,23922,6266
+2307502,Lavras da Mangabeira,CE,17,CREDE 17 - Icó,Centro Sul,30802,7259
+2307601,Limoeiro do Norte,CE,10,CREDE 10 - Russas,Vale do Jaguaribe,59560,13662
+2307635,Madalena,CE,7,CREDE 7 - Canindé,Sertão de Canindé,16896,4507
+2307650,Maracanaú,CE,1,CREDE 1 - Maracanaú,Grande Fortaleza,234509,60313
+2307700,Maranguape,CE,1,CREDE 1 - Maracanaú,Grande Fortaleza,105093,26008
+2307809,Marco,CE,3,CREDE 3 - Acaraú,Litoral Norte,25799,7077
+2307908,Martinópole,CE,4,CREDE 4 - Camocim,Litoral Norte,10846,2981
+2308005,Massapê,CE,6,CREDE 6 - Sobral,Sertão de Sobral,37697,10291
+2308104,Mauriti,CE,20,CREDE 20 - Brejo Santo,Cariri,45561,12289
+2308203,Meruoca,CE,2,CREDE 2 - Itapipoca,Litoral Oeste / Vale do Curu,15157,4003
+2308302,Milagres,CE,20,CREDE 20 - Brejo Santo,Cariri,25900,6337
+2308351,Milhã,CE,6,CREDE 6 - Sobral,Sertão de Sobral,14123,3145
+2308377,Miraíma,CE,14,CREDE 14 - Senador Pompeu,Sertão Central,14196,4093
+2308401,Missão Velha,CE,10,CREDE 10 - Russas,Vale do Jaguaribe,36822,10359
+2308500,Mombaça,CE,14,CREDE 14 - Senador Pompeu,Sertão Central,37735,9315
+2308609,Monsenhor Tabosa,CE,13,CREDE 13 - Crateús,Sertão dos Crateús,17149,4233
+2308708,Morada Nova,CE,3,CREDE 3 - Acaraú,Litoral Norte,61443,13646
+2308807,Moraújo,CE,6,CREDE 6 - Sobral,Sertão de Sobral,8254,2174
+2308906,Morrinhos,CE,6,CREDE 6 - Sobral,Sertão de Sobral,22753,6767
+2309003,Mucambo,CE,6,CREDE 6 - Sobral,Sertão de Sobral,13666,3385
+2309102,Mulungu,CE,8,CREDE 8 - Baturité,Maciço de Baturité,10569,2847
+2309201,Nova Olinda,CE,18,CREDE 18 - Crato,Cariri,15399,4448
+2309300,Nova Russas,CE,13,CREDE 13 - Crateús,Sertão dos Crateús,30699,7587
+2309409,Novo Oriente,CE,13,CREDE 13 - Crateús,Sertão dos Crateús,27545,6749
+2309458,Ocara,CE,6,CREDE 6 - Sobral,Sertão de Sobral,24493,5912
+2309508,Orós,CE,16,CREDE 16 - Iguatu,Centro Sul,19675,4595
+2309607,Pacajus,CE,8,CREDE 8 - Baturité,Maciço de Baturité,70983,18205
+2309706,Pacatuba,CE,1,CREDE 1 - Maracanaú,Grande Fortaleza,81524,22171
+2309805,Pacoti,CE,2,CREDE 2 - Itapipoca,Litoral Oeste / Vale do Curu,11186,2952
+2309904,Pacujá,CE,6,CREDE 6 - Sobral,Sertão de Sobral,6175,1554
+2310001,Palhano,CE,8,CREDE 8 - Baturité,Maciço de Baturité,9346,2204
+2310100,Palmácia,CE,7,CREDE 7 - Canindé,Sertão de Canindé,10242,2551
+2310209,Paracuru,CE,2,CREDE 2 - Itapipoca,Litoral Oeste / Vale do Curu,38980,10247
+2310258,Paraipaba,CE,2,CREDE 2 - Itapipoca,Litoral Oeste / Vale do Curu,32216,8555
+2310308,Parambu,CE,15,CREDE 15 - Tauá,Sertão dos Inhamuns,31445,7907
+2310407,Paramoti,CE,20,CREDE 20 - Brejo Santo,Cariri,10384,2581
+2310506,Pedra Branca,CE,14,CREDE 14 - Senador Pompeu,Sertão Central,40187,9731
+2310605,Penaforte,CE,20,CREDE 20 - Brejo Santo,Cariri,8972,2557
+2310704,Pentecoste,CE,11,CREDE 11 - Jaguaribe,Vale do Jaguaribe,37813,9854
+2310803,Pereiro,CE,20,CREDE 20 - Brejo Santo,Cariri,15274,3771
+2310852,Pindoretama,CE,9,CREDE 9 - Horizonte,Litoral Leste / Grande Fortaleza,23391,5908
+2310902,Piquet Carneiro,CE,14,CREDE 14 - Senador Pompeu,Sertão Central,16616,3690
+2310951,Pires Ferreira,CE,6,CREDE 6 - Sobral,Sertão de Sobral,10606,2621
+2311009,Poranga,CE,13,CREDE 13 - Crateús,Sertão dos Crateús,12065,3195
+2311108,Porteiras,CE,18,CREDE 18 - Crato,Cariri,17050,4593
+2311207,Potengi,CE,11,CREDE 11 - Jaguaribe,Vale do Jaguaribe,8833,2423
+2311231,Potiretama,CE,10,CREDE 10 - Russas,Vale do Jaguaribe,5974,1440
+2311264,Quiterianópolis,CE,15,CREDE 15 - Tauá,Sertão dos Inhamuns,20213,5050
+2311306,Quixadá,CE,12,CREDE 12 - Quixadá,Sertão Central,84168,22455
+2311355,Quixelô,CE,16,CREDE 16 - Iguatu,Centro Sul,15910,3565
+2311405,Quixeramobim,CE,12,CREDE 12 - Quixadá,Sertão Central,82177,20957
+2311504,Quixeré,CE,18,CREDE 18 - Crato,Cariri,20874,5047
+2311603,Redenção,CE,8,CREDE 8 - Baturité,Maciço de Baturité,27214,7092
+2311702,Reriutaba,CE,6,CREDE 6 - Sobral,Sertão de Sobral,18606,4843
+2311801,Russas,CE,10,CREDE 10 - Russas,Vale do Jaguaribe,72928,17108
+2311900,Saboeiro,CE,16,CREDE 16 - Iguatu,Centro Sul,13854,3621
+2311959,Salitre,CE,18,CREDE 18 - Crato,Cariri,16633,4945
+2312205,Santa Quitéria,CE,11,CREDE 11 - Jaguaribe,Vale do Jaguaribe,40183,9944
+2312007,Santana do Acaraú,CE,7,CREDE 7 - Canindé,Sertão de Canindé,30628,8220
+2312106,Santana do Cariri,CE,6,CREDE 6 - Sobral,Sertão de Sobral,16954,4801
+2312700,Senador Pompeu,CE,14,CREDE 14 - Senador Pompeu,Sertão Central,24266,5722
+2312809,Senador Sá,CE,6,CREDE 6 - Sobral,Sertão de Sobral,7262,2035
+2312908,Sobral,CE,6,CREDE 6 - Sobral,Sertão de Sobral,203023,50265
+2313005,Solonópole,CE,14,CREDE 14 - Senador Pompeu,Sertão Central,18179,4040
+2312304,São Benedito,CE,5,CREDE 5 - Tianguá,Serra da Ibiapaba,47640,13568
+2312403,São Gonçalo do Amarante,CE,2,CREDE 2 - Itapipoca,Litoral Oeste / Vale do Curu,54143,14727
+2312502,São João do Jaguaribe,CE,10,CREDE 10 - Russas,Vale do Jaguaribe,5855,1057
+2312601,São Luís do Curu,CE,2,CREDE 2 - Itapipoca,Litoral Oeste / Vale do Curu,10822,2729
+2313104,Tabuleiro do Norte,CE,10,CREDE 10 - Russas,Vale do Jaguaribe,30652,6803
+2313203,Tamboril,CE,13,CREDE 13 - Crateús,Sertão dos Crateús,24815,6082
+2313252,Tarrafas,CE,18,CREDE 18 - Crato,Cariri,7529,1834
+2313302,Tauá,CE,15,CREDE 15 - Tauá,Sertão dos Inhamuns,61227,14719
+2313351,Tejuçuoca,CE,2,CREDE 2 - Itapipoca,Litoral Oeste / Vale do Curu,17154,4948
+2313401,Tianguá,CE,5,CREDE 5 - Tianguá,Serra da Ibiapaba,81506,23136
+2313500,Trairi,CE,2,CREDE 2 - Itapipoca,Litoral Oeste / Vale do Curu,58415,16786
+2313559,Tururu,CE,2,CREDE 2 - Itapipoca,Litoral Oeste / Vale do Curu,15412,4274
+2313609,Ubajara,CE,5,CREDE 5 - Tianguá,Serra da Ibiapaba,32767,9297
+2313708,Umari,CE,17,CREDE 17 - Icó,Centro Sul,6871,1593
+2313757,Umirim,CE,2,CREDE 2 - Itapipoca,Litoral Oeste / Vale do Curu,17470,5043
+2313807,Uruburetama,CE,6,CREDE 6 - Sobral,Sertão de Sobral,20189,5698
+2313906,Uruoca,CE,4,CREDE 4 - Camocim,Litoral Norte,13746,3663
+2313955,Varjota,CE,2,CREDE 2 - Itapipoca,Litoral Oeste / Vale do Curu,18105,4849
+2314102,Viçosa do Ceará,CE,5,CREDE 5 - Tianguá,Serra da Ibiapaba,59712,17325
+2314003,Várzea Alegre,CE,17,CREDE 17 - Icó,Centro Sul,38984,9257

@@ -1,0 +1,54 @@
+===========================================================================
+RELATÓRIO DE AUDITORIA E QUALIDADE DE DADOS — OBSERVATÓRIO EDUCAÇÃO CE
+BANCO: PostgreSQL
+===========================================================================
+
+[1] VOLUMETRIA DAS TABELAS NO POSTGRESQL
+  - dim_escola                  :    8,646 registros
+  - dim_municipio               :      184 registros
+  - fato_censo_escola           :   53,359 registros
+  - fato_educacao_municipio     :    1,288 registros
+  - fato_ibge_pnad_ceara        :        7 registros
+
+[2] INTEGRIDADE DE CHAVES PRIMÁRIAS E REFERENCIAIS
+  - Duplicatas em dim_municipio (id_municipio)         : 0
+  - Duplicatas em dim_escola (id_escola)               : 0
+  - Duplicatas em fato_educacao_municipio (ano, mun)   : 0
+  - Duplicatas em fato_censo_escola (ano, escola)      : 0
+  - Órfãos fato_educacao_municipio -> dim_municipio    : 0
+  - Órfãos dim_escola -> dim_municipio                 : 0
+  - Órfãos fato_censo_escola -> dim_escola             : 0
+
+[3] COBERTURA TERRITORIAL (184 MUNICÍPIOS DO CEARÁ)
+  - Total de municípios únicos                         : 184
+  - Municípios sem CREDE atribuída                     : 0
+  - Municípios sem População IBGE 2022                 : 0
+
+[4] COMPLETUDE DE INDICADORES POR ANO (% PREENCHIDO NOS 184 MUNICÍPIOS)
+      mat_total  pct_tempo_integral  pct_internet_banda_larga  taxa_cobertura_0_a_17  ideb_anos_iniciais  ideb_anos_finais  ideb_ensino_medio  taxa_abandono_ef  taxa_abandono_medio  taxa_distorcao_ef  taxa_distorcao_idade_serie
+ano                                                                                                                                                                                                                                
+2019      100.0               100.0                     100.0                  100.0               100.0             100.0              100.0             100.0                100.0              100.0                       100.0
+2020      100.0               100.0                     100.0                  100.0                 0.0               0.0                0.0               0.0                  0.0              100.0                       100.0
+2021      100.0               100.0                     100.0                  100.0                99.5              99.5               99.5             100.0                100.0              100.0                       100.0
+2022      100.0               100.0                     100.0                  100.0                 0.0               0.0                0.0             100.0                100.0              100.0                       100.0
+2023      100.0               100.0                     100.0                  100.0               100.0             100.0              100.0               0.0                  0.0                0.0                         0.0
+2024      100.0               100.0                     100.0                  100.0                 0.0               0.0                0.0               0.0                  0.0                0.0                         0.0
+2025      100.0               100.0                     100.0                  100.0                99.5              99.5              100.0               0.0                  0.0                0.0                         0.0
+
+[5] VALIDAÇÃO DE DOMÍNIO E REGRAS DE NEGÓCIO
+  - Registros com matrícula negativa                   : 0
+  - Soma de etapas > 115% da matrícula total           : 26
+  - Percentual de internet fora de [0, 100]            : 0
+  - Nota IDEB fora da escala [0, 10]                   : 0
+  - Taxa de abandono EM fora de [0, 100]               : 0
+
+[6] ESTATÍSTICAS DESCRITIVAS — MÉDIA DOS 184 MUNICÍPIOS POR ANO
+      total_matriculas_ce  media_tempo_integral_pct  media_internet_pct  media_ideb_ai  media_ideb_af  media_ideb_em  media_abandono_em
+ano                                                                                                                                    
+2019              2161816                     25.28               83.04           6.36           5.24           4.35               3.73
+2020              2132240                     17.19               85.33            NaN            NaN            NaN                NaN
+2021              2123623                     20.96               89.12           6.25           5.40           4.51               1.48
+2022              2140122                     28.08               94.24            NaN            NaN            NaN               2.86
+2023              2136831                     36.32               96.60           6.77           5.55           4.54                NaN
+2024              2132934                     40.27               98.17            NaN            NaN            NaN                NaN
+2025              2108135                     47.36               99.34           7.18           5.90           4.68                NaN
